@@ -1,0 +1,9 @@
+:root { color-scheme: light dark; --fg:#1a1a1a; --bg:#fafaf8; --muted:#666; --accent:#c8102e; }
+@media (prefers-color-scheme: dark) { :root { --fg:#eee; --bg:#141414; --muted:#aaa; --accent:#ff5a6e; } }
+body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.75 -apple-system, "Hiragino Sans", sans-serif; }
+main { max-width:680px; margin:0 auto; padding:32px 16px 64px; }
+h1 { font-size:1.6rem; margin:0 0 4px; }
+h2 { font-size:1.15rem; margin:2em 0 .4em; border-left:4px solid var(--accent); padding-left:10px; }
+.meta { color:var(--muted); font-size:.9rem; }
+a { color:var(--accent); }
+li { margin:.3em 0; }
